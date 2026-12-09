@@ -1,9 +1,11 @@
-## EN64 1.0.7
+## EN64 1.0.8
 
-The first release on torusapps.com.
+A new opening screen.
 
-EN64 plays your own Nintendo 64 cartridges on Android, with saves, save states, rewind and controller mapping kept on your phone. Friends can join on nearby phones over Wi-Fi, or a paired phone can act as Player 2's controller over Bluetooth. No adverts, no account and no tracking.
+- Rebuilt opening screen: the mark, name and tagline now sit exactly in the centre of every screen
+- New 2-second opening animation: a rolling grid floor, the EN64 mark spinning in through orbit rings and landing with a shock ring, and the name dropping in letter by letter
+- Nothing else changed; saves, states, backups and multiplayer carry over from 1.0.7
 
-The matching GPL source code is attached as EN64-1.0.7-source.zip.
+The matching GPL source code is attached as EN64-1.0.8-source.zip.
 
 Download EN64.apk below, or from https://torusapps.com/en64/
