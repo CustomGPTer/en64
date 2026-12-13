@@ -12,6 +12,27 @@
 
 EN64 plays your own Nintendo 64 cartridges, with save slots, rewind, Controller Studio and Rumble, Controller and Transfer Pak support. Up to four players can join on nearby phones over Wi-Fi, or a paired phone can be Player 2's controller over Bluetooth. No adverts, no account and no tracking.
 
+### Playing
+
+- **Mupen64Plus-Next core:** A proven N64 core, packaged for Android.
+- **Three renderers:** GLideN64, the accurate Angrylion, or ParaLLEl on Vulkan phones as a preview.
+- **Save slots and rewind:** Named save slots, rewind in solo play, fast-forward ×2 and automatic recovery saves.
+- **Paks:** Controller Pak, Rumble Pak through your phone's vibration, and Transfer Pak with a Game Boy cartridge.
+
+### Controls
+
+- **Controller Studio:** Lay out the touch controls for portrait and landscape.
+- **Physical controllers:** Map and calibrate a gamepad, with stick dead zone settings.
+- **Accessible touch controls:** Clear, labelled on-screen buttons.
+- **Portrait or landscape:** Choose your default display mode.
+
+### Together and your data
+
+- **Wi-Fi rooms:** Up to four players, joined by QR code or a pasted invite.
+- **Bluetooth controller:** A paired phone becomes Player 2's controller on a shared screen.
+- **Encrypted backups:** Back up saves and states, with an optional password, checked before restoring.
+- **Share the app:** A friend can scan a QR code to download EN64 from your phone.
+
 > **Please read before you download:** Playing copies of games you have no right to copy can break copyright law. [What the law says](https://torusapps.com/law/#en64).
 
 ## Download the EN64 APK
